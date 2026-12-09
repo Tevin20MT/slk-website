@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | SLK Independent</title>
+<meta name="description" content="Review your SLK Independent order and pay securely.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.yourdomain.co.za/checkout.html">
+<meta property="og:title" content="Checkout | SLK Independent"><meta property="og:description" content="Review your SLK Independent order and pay securely."><meta property="og:image" content="https://www.yourdomain.co.za/images/logo.png"><meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html" aria-label="SLK Independent home"><img src="images/logo.png" alt="SLK Independent logo" width="52" height="48"></a>
+<button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about-us.html">About us</a><a href="services.html">Services</a><a href="news.html">News</a><a href="shop.html">Shop</a><a href="join.html">Join</a><a href="contact.html">Contact</a><a class="cart" href="checkout.html">Cart (<span class="cart-count">0</span>)</a></nav>
+</div></header>
+<main id="main">
+<div class="page-title"><div class="wrap"><h1 style="font-size:clamp(2.6rem,8vw,4.5rem)">Checkout</h1><p>Review your cart, then pay.</p></div></div>
+<section><div class="wrap two" style="align-items:start"><div><h2>Your cart</h2><div class="sum" id="summary" aria-live="polite"></div><p class="note"><a href="shop.html">Keep shopping</a></p></div>
+<form action="forms/shop.php" method="post" data-validate novalidate><div class="msg" role="alert"></div>
+<input type="hidden" name="type" value="order"><input type="hidden" name="cart" id="cartjson" value="[]">
+<h2>Your details</h2>
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Collection or delivery<select name="delivery" id="delivery"><option value="col">Collect in Rustenburg (free)</option><option value="del">Deliver in South Africa (R60)</option></select></label>
+<label>Delivery address (if delivering)<textarea name="address" rows="3" autocomplete="street-address"></textarea></label>
+<h3>Payment</h3><div class="pay"><label><input type="radio" name="method" value="payfast" checked>Card or instant EFT (secure PayFast page)</label><label><input type="radio" name="method" value="cod">Pay on collection or delivery</label></div>
+<label class="check"><input type="checkbox" name="consent" value="1" required>I accept the <a href="terms.html">terms</a> and <a href="privacy.html">privacy notice</a>.</label>
+<div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div><button class="btn" type="submit">Place order and pay</button><p class="note">We never see or store your card details. Payment happens on PayFast.</p></form></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="fgrid">
+<div><img src="images/logo.png" alt="SLK Independent" width="76" height="70"><p>Seriti Le Kaelo (SLK26) is an independent party in Rustenburg, North West. Lerona Re Batho.</p></div>
+<div><h3>Explore</h3><a href="about-us.html">About us</a><a href="leadership.html">Leadership</a><a href="services.html">What we do</a><a href="news.html">News</a></div>
+<div><h3>Get involved</h3><a href="join.html">Join SLK26</a><a href="donate.html">Donate</a><a href="shop.html">Shop</a><a href="https://elections.org.za" rel="noopener">Register to vote</a></div>
+<div><h3>Contact</h3><a href="tel:+27716357914">Media: 071 635 7914</a><a href="https://wa.me/27728075390" rel="noopener">Join on WhatsApp: 072 807 5390</a><a href="tel:+27839239589">Merchandise: 083 923 95 89</a><a href="contact.html">Send a message</a></div>
+</div>
+<div class="copy">© <span class="year">2026</span> SLK Independent. <a style="display:inline" href="privacy.html">Privacy</a> · <a style="display:inline" href="terms.html">Terms</a></div>
+</div></footer>
+<script src="JS/script.js" defer></script>
+</body>
+</html>
